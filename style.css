@@ -1,6 +1,7 @@
 body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #111; }
 main { max-width: 680px; margin: 32px auto; padding: 0 20px; }
-h1 { font-size: 2rem; margin: 0 0 24px; }
+.topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 24px; }
+h1 { font-size: 2rem; margin: 0; }
 h2 { font-size: 1.25rem; margin: 0 0 14px; }
 section { border: 2px solid #E5E1EC; border-radius: 14px; padding: 18px; margin-bottom: 22px; }
 .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 12px; }
@@ -24,3 +25,16 @@ input { font: inherit; padding: 8px 10px; border: 2px solid #E5E1EC; border-radi
 .wait { color: #6B6B76; font-size: .9rem; }
 #q-msg { color: #D6336C; font-weight: 700; min-height: 1.2em; margin: 0 0 8px; }
 #next { background: #1F9D55; border-color: #1F9D55; }
+
+/* Тёмная тема */
+body.dark { background: #1A1A1A; color: #EDEDED; }
+body.dark section { border-color: #333; }
+body.dark input { border-color: #333; background: #262626; color: #EDEDED; }
+body.dark .player { border-color: #333; }
+body.dark .player.serving { border-color: #333; }
+body.dark #q-list li { border-bottom-color: #333; }
+body.dark .wait { color: #9A9AA5; }
+body.dark button.ghost { background: #262626; color: #B98CF0; }
+body.dark #status { color: #3DDC84; }
+body.dark .pos { color: #B98CF0; }
+body.dark #q-msg { color: #FF6B9D; }

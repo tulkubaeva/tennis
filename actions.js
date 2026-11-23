@@ -1,6 +1,11 @@
 // РЕАГИРУЕТ.
 // Что происходит по нажатиям. В конце — первый запуск страницы.
 
+// Тема
+document.getElementById('theme').addEventListener('click', () => {
+  document.body.classList.toggle('dark');
+});
+
 // Очередь
 document.getElementById('q-add').addEventListener('click', () => {
   const field = document.getElementById('q-name');
