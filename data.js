@@ -1,4 +1,4 @@
-// ПОМНИТ И СЧИТАЕТ.
+/// ПОМНИТ И СЧИТАЕТ.
 // Здесь данные и функции, которые только считают. Страницу этот файл не трогает.
 
 // Очередь
@@ -36,4 +36,20 @@ function server() {
   const total = s.a + s.b;
   const index = (s.a >= 6 && s.b >= 6) ? total : Math.floor(total / 2);
   return index % 2 === 0 ? 'a' : 'b';
+}
+
+// Победители перемены
+let winners = []; // [{ name: 'Иван И.', wins: 2 }, ...]
+
+function addWinner(name) {
+  if (!name) return;
+  const k = key(name);
+  const found = winners.find((w) => key(w.name) === k);
+  if (found) {
+    found.wins += 1;
+  } else {
+    winners.push({ name: name, wins: 1 });
+  }
+  winners.sort((x, y) => y.wins - x.wins || x.name.localeCompare(y.name));
+}
 }

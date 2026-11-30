@@ -26,6 +26,10 @@ input { font: inherit; padding: 8px 10px; border: 2px solid #E5E1EC; border-radi
 #q-msg { color: #D6336C; font-weight: 700; min-height: 1.2em; margin: 0 0 8px; }
 #next { background: #1F9D55; border-color: #1F9D55; }
 
+/* Победители перемены */
+#winners-list { list-style: none; padding: 0; margin: 0; }
+#winners-list li { display: flex; align-items: center; gap: 10px; padding: 8px 0; border-bottom: 1px solid #E5E1EC; }
+
 /* Тёмная тема */
 body.dark { background: #1A1A1A; color: #EDEDED; }
 body.dark section { border-color: #333; }
@@ -33,6 +37,7 @@ body.dark input { border-color: #333; background: #262626; color: #EDEDED; }
 body.dark .player { border-color: #333; }
 body.dark .player.serving { border-color: #333; }
 body.dark #q-list li { border-bottom-color: #333; }
+body.dark #winners-list li { border-bottom-color: #333; }
 body.dark .wait { color: #9A9AA5; }
 body.dark button.ghost { background: #262626; color: #B98CF0; }
 body.dark #status { color: #3DDC84; }
