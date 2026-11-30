@@ -1,6 +1,3 @@
-// РИСУЕТ.
-// Функции, которые переносят данные на страницу. Сами ничего не решают.
-
 function renderQueue() {
     document.getElementById('now').textContent = playing || '—'
     const list = document.getElementById('q-list')

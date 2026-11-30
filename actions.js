@@ -1,12 +1,7 @@
-// РЕАГИРУЕТ.
-// Что происходит по нажатиям. В конце — первый запуск страницы.
-
-// Тема
 document.getElementById('theme').addEventListener('click', () => {
     document.body.classList.toggle('dark')
 })
 
-// Очередь
 document.getElementById('q-add').addEventListener('click', () => {
     const field = document.getElementById('q-name')
     const name = field.value.trim()
@@ -57,7 +52,6 @@ document.getElementById('q-clear').addEventListener('click', () => {
     renderQueue()
 })
 
-// Партия
 document.querySelectorAll('[data-player]').forEach((btn) => {
     btn.addEventListener('click', () => {
         if (winner()) return
@@ -66,7 +60,6 @@ document.querySelectorAll('[data-player]').forEach((btn) => {
     })
 })
 
-// Отмена и новая игра меняют историю очков и перерисовывают табло
 function changeHistory(action) {
     if (action === 'undo') history.pop()
     if (action === 'new') history = []
@@ -91,7 +84,6 @@ document.getElementById('newgame').addEventListener('click', () => {
 document.getElementById('name-a').addEventListener('input', renderMatch)
 document.getElementById('name-b').addEventListener('input', renderMatch)
 
-// Первый запуск
 setInterval(renderQueue, 5000)
 renderMatch()
 renderQueue()
